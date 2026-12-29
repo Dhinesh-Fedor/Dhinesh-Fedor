@@ -15,7 +15,16 @@ I'm interested in **systems programming, distributed systems and backend develop
 | **Achievement** | **Smart India Hackathon 2025, winning team in the college internal round**<br>Among more than 1,500 participants |
 | **Coursework** | Operating systems, databases, data structures and algorithms, OOP, big data frameworks |
 
-**Want to work together?** Email me at [dhineshkumar.m.work@gmail.com](mailto:dhineshkumar.m.work@gmail.com).
+**Want to work together?** [Email](mailto:dhineshkumar.m.work@gmail.com)
+
+### Things I took apart
+
+| Project | What it does | Built with |
+| :-- | :-- | :-- |
+| **[LAN Artifact Cache](https://github.com/Dhinesh-Fedor/LAN-Artifact-Cache)** | **Why download a file again if the next computer has it?**<br>A peer-to-peer cache where computers on a network find each other and share files, each checked by its SHA-256 hash. Wrote 1.2 GiB/s to cache in local benchmarks. | Go, UDP, TCP, consistent hashing |
+| **[Key-Value Store](https://github.com/Dhinesh-Fedor/Key-Value-Store)** | **How does a database remember?**<br>An in-memory database that serves many clients at once, speaks the Redis protocol (RESP2), expires keys and recovers after a crash. | C++, TCP/IP, epoll |
+| **[Low-Latency IPC](https://github.com/Dhinesh-Fedor/Low-Latency-IPC)** | **What makes one system faster than another?**<br>Sockets, mutex channels and ring buffers, timed against each other. The fastest averaged 2.05M round trips a second, with a median of 424 ns. | C++, POSIX, shared memory |
+| **[TinyELF](https://github.com/Dhinesh-Fedor/TinyELF)** | **What actually happens when a program runs?**<br>A minimal ELF64 loader that checks a static program, maps it into memory, builds its starting stack and runs it. | C, Linux, x86-64 |
 
 ### My toolbox
 
