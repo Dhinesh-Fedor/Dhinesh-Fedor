@@ -58,10 +58,4 @@ Want the same desk? **[Take my dotfiles →](https://github.com/Dhinesh-Fedor/do
   <img src="assets/stars-dark.svg" width="100%" alt="A star map. What I reach for: C, C++, Go, Python, Linux. What I'm still charting: the Linux kernel, device drivers, CPUs, compilers, linking.">
 </picture>
 
-### Questions I'm still chasing
-
-- How does virtual memory become physical memory?
-- What happens inside a TCP connection?
-- How do computers coordinate when everything happens at once?
-
 <p align="center"><i>Some things you understand by taking them apart.<br>Others, only by staying with them.</i></p>
